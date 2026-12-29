@@ -82,11 +82,10 @@ nicolas = {
 
 ---
 
-### GitHub Stats
+### GitHub Activity
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NicolasPuerta&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NicolasPuerta&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=NicolasPuerta&theme=tokyonight&hide_border=true)
 
 </div>
